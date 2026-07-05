@@ -48,7 +48,7 @@ Repo history is forever — solutions must never be committed, even in a "privat
 
 - `schedule.yml` — single source of truth for schedule and materials pages
 - `materials/` — public PDFs and handouts
-- `cases/` — interactive discussion sites (drop in from Opus builds)
+- `discussion-sites/` — interactive discussion sites (drop in from Opus builds)
 - `files/` — syllabus PDF, verification log template, etc.
 
 ## License
